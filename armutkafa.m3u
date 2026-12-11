@@ -1,0 +1,221 @@
+EXTM3U
+#EXTINF:-1 Bikanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 AfroturkTV
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 A2TV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 bebetoTV music
+https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8
+#EXTINF:-1 Euro D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8 
+#EXTINF:-1 viva istanbul
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst (720p)
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network (Turkiye)
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="General",Cine 1 (1080p)
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Lifestyle",DMAX (Turkiye) (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 7 numara
+http://79.76.38.21/yt/YedinumaradizisiTRT.m3u8
+#EXTINF:-1 25film
+http://79.76.38.21/yt/25FilmTR.m3u8
+#EXTINF:-1 arzu film
+http://79.76.38.21/yt/arzufilm1964.m3u8
+#EXTINF:-1 gulsah film
+http://79.76.38.21/yt/GulsahFilmOfficial.m3u8
+#EXTINF:-1 show tv
+http://79.76.38.21/yt/showtv.m3u8
+#EXTINF:-1 star tv
+http://79.76.38.21/yt/StarTVResmi.m3u8
+#EXTINF:-1 atv euro
+http://79.76.38.21/yt/atvturkiye.m3u8
+#EXTINF:-1 ntv
+http://79.76.38.21/yt/ntv.m3u8
+#EXTINF:-1 sozcu
+http://79.76.38.21/yt/sozcutelevizyonu.m3u8
+#EXTINF:-1 cnntur
+http://79.76.38.21/yt/cnnturk.m3u8
+#EXTINF:-1 haberturktv
+http://79.76.38.21/yt/haberturktv.m3u8
+#EXTINF:-1 ahaber
+http://79.76.38.21/yt/Ahaber.m3u8
+#EXTINF:-1 aspor
+http://79.76.38.21/yt/ASpor.m3u8
+#EXTINF:-1 kanal7
+http://79.76.38.21/yt/kanal7tvcanli.m3u8
+#EXTINF:-1 cnbce
+http://79.76.38.21/yt/cnbce.m3u8
+#EXTINF:-1 tvnet
+http://79.76.38.21/yt/TVNET.m3u8
+#EXTINF:-1 ulusalkanalTV
+http://79.76.38.21/yt/ulusalkanalTV.m3u8
+#EXTINF:-1 24
+http://79.76.38.21/yt/YirmidortTV.m3u8
+#EXTINF:-1 bloomberght
+http://79.76.38.21/yt/bloomberght.m3u8
+#EXTINF:-1 trthaber
+http://79.76.38.21/yt/trthaber.m3u8
+#EXTINF:-1 haberglobal
+http://79.76.38.21/yt/haberglobal.m3u8
+#EXTINF:-1 beinsportsturkiye
+http://79.76.38.21/yt/beinsportsturkiye.m3u8
+#EXTINF:-1 tv100
+http://79.76.38.21/yt/tv100.m3u8
+#EXTINF:-1 tgrthaber
+http://79.76.38.21/yt/tgrthaber.m3u8
+#EXTINF:-1 benguturk
+http://79.76.38.21/yt/tvbenguturk.m3u8
+#EXTINF:-1 trtcocuk
+http://79.76.38.21/yt/trtcocuk.m3u8
+#EXTINF:-1 DiyanetCocuk
+http://79.76.38.21/yt/DiyanetCocuk.m3u8
+#EXTINF:-1 KurtlarVadisi
+http://79.76.38.21/yt/KurtlarVadisi.m3u8
+#EXTINF:-1 NatGeo
+http://79.76.38.21/yt/NatGeo.m3u8
+#EXTINF:-1 NatGeoAnimals
+http://79.76.38.21/yt/NatGeoAnimals.m3u8
+#EXTINF:-1 animalplanet
+http://79.76.38.21/yt/animalplanet.m3u8
+#EXTINF:-1 discovery
+http://79.76.38.21/yt/discovery.m3u8
+#EXTINF:-1 liderhabertv
+http://79.76.38.21/yt/liderhabertv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gdbyhx2/spotify.png" group-title="11. |TR|🇹🇷 MÜZİK 🎵🎺",SPOTIFY TUR • 2026 👍🔥
+https://video.twimg.com/amplify_video/2084258034658799616/pl/avc1/1280x720/CsIMbUGFLyw6iVis.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gdbyhx2/spotify.png",SPOTIFY TUR • TRLIST 👤🎧
+https://video.twimg.com/amplify_video/2084258527325863937/pl/avc1/1280x720/Qq7MA78s8ejPjMFH.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wy1H8jM/pturkttaze.png",POWER TÜRK TAPTAZE
+http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rZxNWKv/pslow.png",POWER TÜRK SLOW
+http://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FgCW885/pturkakustik.png",POWER TÜRK AKUSTİK
+http://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/B6N9KsN/powerturk22.png",POWER TÜRK TV
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/B6N9KsN/powerturk22.png",POWER TÜRK TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4SsJS4R/dreamturk.png",DREAM TÜRK
+http://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6401NQw/kraltv.png",KRAL - KRAL POP
+http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6401NQw/kraltv.png",KRAL - KRAL POP
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d6Zfm2P/trtmuzik21c.png",TRT MÜZİK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cQfPfgR/tatlises.png",TATLISES
+https://live.artidijitalmedya.com/artidijital_tatlisestv/tatlisestv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wSPFds2/nr1turk.png",NUMBER ONE TÜRK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg",NUMBER ONE TÜRK ASK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jJWLsCQ/nr1ask.jpg",NUMBER ONE TÜRK ASK
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/824MwJ6/nr1damar.jpg",NUMBER ONE TÜRK DAMAR
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/824MwJ6/nr1damar.jpg",NUMBER ONE TÜRK DAMAR
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LR5v10B/nr1dance.jpg",NUMBER ONE TÜRK DANCE
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bQHyST5/nr1tv.png",NUMBER ONE
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9grLJCS/fone22.png",FASHION ONE
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xhfcTC7/powertv.png",POWER TV
+http://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xhfcTC7/powertv.png",POWER TV
+https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FVNL477/pdance.png",POWER DANCE
+http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VLQ6cmV/plove.png",POWER LOVE
+http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bQHyST5/nr1tv.png",NUMBER ONE (backup)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e17cd6360b_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LR5v10B/nr1dance.jpg",NUMBER ONE TÜRK DANCE (backup)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9grLJCS/fone22.png",FASHION ONE (backup)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6401NQw/kraltv.png",KRAL - KRAL POP (backup)
+http://dygvideo.dygdigital.com/live/hls/puhukralpopdai?m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6401NQw/kraltv.png",KRAL - KRAL POP (backup)
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=f38a38b4-ce55-4040-8676-9826937d6128
+#EXTINF:-1 kanald
+https://ghjkli.denek1544.workers.dev/izle/kanald-112.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 showtv
+http://87.121.104.29:5010/channel?id=245949&token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 atv 
+https://ghjkli.denek1544.workers.dev/izle/atv-110.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 star
+https://ghjkli.denek1544.workers.dev/izle/startv-113.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sihirliannem
+http://87.121.104.29:1071/sihirliannem/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 viastory
+https://ghjkli.denek1544.workers.dev/izle/viasathistory.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 love natur
+https://ghjkli.denek1544.workers.dev/izle/lovenature.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 bbc
+https://ghjkli.denek1544.workers.dev/izle/bbcearthhd.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sinema tv
+https://ghjkli.denek1544.workers.dev/izle/sinematv-61.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sinematvaile
+https://ghjkli.denek1544.workers.dev/izle/sinematvaile.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sinematvaksiyon
+https://ghjkli.denek1544.workers.dev/izle/sinematvaksiyon.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sinematvkomedi
+https://ghjkli.denek1544.workers.dev/izle/sinematvkomedi.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 sinematv1001
+https://ghjkli.denek1544.workers.dev/izle/sinematv1001.m3u8?token=9acc9d8268dddbde0f829886bfc032ba
+#EXTINF:-1 rafadan tayfa
+http://87.121.104.29:1071/trtcocukyt/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 kral akustik
+http://87.121.104.29:1071/kralmuzikyt/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 tlc
+http://exchange.cdnrdn.com:9090/TR-N/TLC_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 trt1 
+http://exchange.cdnrdn.com:9090/TR/trt1hd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 spacetoon
+http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1  now 
+http://exchange.cdnrdn.com:9090/TR/nowhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 minika cocuk
+http://exchange.cdnrdn.com:9090/TR/minikacocuk-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 dmax
+http://exchange.cdnrdn.com:9090/TR-N/DMAX_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 cartoontv
+http://exchange.cdnrdn.com:9090/TR/cartoonnetwork-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tlc tr
+http://exchange.cdnrdn.com:9090/TR-N/TLC_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 trthaber
+http://exchange.cdnrdn.com:9090/TR/trthaberhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tv2
+http://exchange.cdnrdn.com:9090/TR/tv2hd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tv8
+http://exchange.cdnrdn.com:9090/TR/tv8hd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 tytturk
+http://exchange.cdnrdn.com:9090/TR/tytturkhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 güldür güldür
+http://87.121.104.29:1071/guldurguldur/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 mr bean
+http://87.121.104.29:1071/mrbeancartoonyt/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 akvaryum
+http://87.121.104.29:1071/akvaryumyt/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
+#EXTINF:-1 tivibuspor 
+http://exchange.cdnrdn.com:9090/TR/tivibusporhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 showturk 
+http://exchange.cdnrdn.com:9090/TR/showturkhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
+#EXTINF:-1 balkan turk
+http://live.euromediacenter.com/balkanturktv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 yansimasinematv
+http://cdn4.yayin.com.tr/yansimasinematv/video.m3u8
+#EXTINF:-1 sdm sinema
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 CIZGI-FIM.TV
+http://stream.tvcdn.net/cocuk-egitim/cizgi-film-tv.m3u8
+#EXTINF:-1 
+#EXTINF:-1
+#EXTINF:-1
+#EXTINF:-1
