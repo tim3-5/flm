@@ -1,4 +1,8 @@
-EXTM3U
+#EXTM3U
+#EXTINF:-1, Benspr
+http://92.5.166.217:8087/bs1hd
+#EXTINF:-1, TRT1
+http://92.5.166.217/trt1
 #EXTINF:-1,TR +TRT 1 HD
 http://213.115.248.46:9000/TR_-_TRT_1_HD_PLUS/tracks-v1a1/mono.m3u8
 #EXTINF:-1,TR + Trt1 YEDEK
