@@ -1,0 +1,253 @@
+EXTM3U
+#EXTINF:-1,TR +TRT 1 HD
+http://213.115.248.46:9000/TR_-_TRT_1_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + Trt1 YEDEK
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR + ATV HD+
+https://trkvz-dev.daioncdn.net/atv/atv_1080p.m3u8?&sid=3tjvwqpdk9uf&app=8672c3cb-70f1-4686-9158-cc03a23c6b0f&ce=3
+#EXTINF:-1,TR + ATV HD+ Yedek
+http://213.115.248.46:9000/TR_-_ATV_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + KANAL D HD
+http://213.115.248.46:9000/TR_-_KANAL_D_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + STAR HD
+http://213.115.248.46:9000/TR_-_STAR_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + FOX HD
+http://213.115.248.46:9000/TR_-_FOX_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + TV 8 HD
+http://213.115.248.46:9000/TR_-_TV_8_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + TV 8,5 HD
+http://213.115.248.46:9000/TR_-_TV_8.5_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + 360 HD
+http://213.115.248.46:9000/TR_-_360_TV_HD_PLUS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TR + Afyon Turk HD
+https://5be5d840359c6.streamlock.net/afyonturktv/afyonturktv/playlist.m3u8
+#EXTINF:-1,TR + Recep ivedik HD
+http://vizyontv.yayin.com.tr/recep-ivedik-tv/recep-ivedik-tv/chunklist_w793354047.m3u8
+#EXTINF:-1,TR + SABAN TV HD
+http://vizyontv.yayin.com.tr/kemal-sunal-tv/kemal-sunal-tv/chunklist_w1091739803.m3u8
+#EXTINF:-1,TR + Sener Sen HD
+http://vizyontv.yayin.com.tr/senersen-tv/senersen-tv/chunklist_w1524488266.m3u8
+#EXTINF:-1,TR + Yesilcam HD
+http://vizyontv.yayin.com.tr/yesilcam-nostalji-tv/yesilcam-nostalji-tv/chunklist_w993048745.m3u8
+#EXTINF:-1,TR + Sinema yerli
+http://cdn1-tr2tv.yayin.com.tr/tr2tv/ngrp:tr2tv/chunklist_w1574130832_b1696000.m3u8
+#EXTINF:-1,TR + Durak tv
+http://145.239.37.125:20458/duraktv/duraktv/playlist.m3u8
+#EXTINF:-1,TR + Life tv
+http://88.99.64.32/lifetv/bant1/playlist.m3u8
+#EXTINF:-1,TR + Misket tv
+http://misket.tv:2020/anka-icin-test/fhoPny6SRC/3892
+#EXTINF:-1,TR + Kanal İstanbul
+http://cdn1-kanalistanbultv.yayin.com.tr/kanalistanbultv/ngrp:kanalistanbultv/chunklist_w1612362189_b1596000.m3u8
+#EXTINF:-1,TR +WARNER TV
+http://203.154.243.89:11205/
+#EXTINF:-1,TR +KEMAL SUNAL TV
+http://145.239.37.125:20458/sabantv/sabantv/playlist.m3u8
+#EXTINF:-1,TR +FİL TV
+https://umt02.videobulut.com/35/3811/6R34V8psE2T3/6R34V8psE2T3.mpd
+#EXTINF:-1,TR +FİLM CLUB
+https://umt02.videobulut.com/35/3811/4f00V7XsCjsw/4f00V7XsCjsw.mpd
+#EXTINF:-1,TR +FİLM CLUB AKSİYON
+https://umt02.videobulut.com/35/3811/5f9Xb7usdAs1/5f9Xb7usdAs1.mpd
+#EXTINF:-1,TR +FİLM CLUB KOMEDİ
+https://umt02.videobulut.com/35/3811/3wV3C62sbusZ/3wV3C62sbusZ.mpd
+#EXTINF:-1,TR +TRT 1
+https://59c7ea6bec1c6.streamlock.net/filbox/trt1.stream/playlist.m3u8
+#EXTINF:-1,TR +ATV
+https://59c7ea6bec1c6.streamlock.net/filbox/atv.stream/playlist.m3u8
+#EXTINF:-1,TR +SHOW TV
+https://59c7ea6bec1c6.streamlock.net/filbox/showtv.stream/playlist.m3u8
+#EXTINF:-1,TR +KANAL D
+https://59c7ea6bec1c6.streamlock.net/filbox/kanald.stream/playlist.m3u8
+#EXTINF:-1,TR +STAR TV
+https://59c7ea6bec1c6.streamlock.net/filbox/startv.stream/playlist.m3u8
+#EXTINF:-1,TR +KANAL 7
+https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8
+#EXTINF:-1,TR +FOX TV
+https://59c7ea6bec1c6.streamlock.net/filbox/foxtv.stream/playlist.m3u8
+#EXTINF:-1,TR +TV8
+https://59c7ea6bec1c6.streamlock.net/filbox/tv8.stream/playlist.m3u8
+#EXTINF:-1,TR +BEYAZ TV
+https://59c7ea6bec1c6.streamlock.net/filbox/beyaztv.stream/playlist.m3u8
+#EXTINF:-1,TR +TEVE2
+https://59c7ea6bec1c6.streamlock.net/filbox/teve2.stream/playlist.m3u8
+#EXTINF:-1,TR +360 TV
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1,TR +TLC
+https://59c7ea6bec1c6.streamlock.net/filbox/tlc.stream/playlist.m3u8
+#EXTINF:-1,TR +DMAX
+https://59c7ea6bec1c6.streamlock.net/filbox/dmax.stream/playlist.m3u8
+#EXTINF:-1,TR +TV 100
+https://59c7ea6bec1c6.streamlock.net/filbox/tv100.stream/playlist.m3u8
+#EXTINF:-1,TR +UCANKUS TV
+https://ucankus-live.cdnnew.com/ucankus/ucankus.m3u8
+#EXTINF:-1,TR +TV8.5
+https://59cba4d34b678.streamlock.net/filbox/tv8-5.stream/playlist.m3u8
+#EXTINF:-1,TR +BİZİMEV TV
+http://mn-nl.mncdn.com/blutv_bizimev/bizimev_sd.smil/playlist.m3u8
+#EXTINF:-1,TR +KANAL B
+http://212.174.58.161/hls-live/livepkgr/_definst_/liveevent/kanalb.m3u8
+#EXTINF:-1,TR +GENÇ TV (KIBRIS)
+http://kuzeykibris.tv/m3u8/tv_genc.m3u8
+#EXTINF:-1,TR +TELEON TV
+https://streaming.netdirekt.com.tr/35757/msyapi/teleontv_hd/playlist.m3u8
+#EXTINF:-1,TR +ÜNİVERSİTE TV
+https://5be5d840359c6.streamlock.net/unitv/unitv/chunklist.m3u8
+#EXTINF:-1,TR +VAV TV
+https://59c7ea6bec1c6.streamlock.net/filbox/vavtv.stream/playlist.m3u8
+#EXTINF:-1,TR +BENGÜTÜRK
+https://59c7ea6bec1c6.streamlock.net/filbox/benguturk.stream/playlist.m3u8
+#EXTINF:-1,TR +TRT 2
+http://tv-trt2.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +TRT HABER
+https://tv-trthaber.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +A HABER
+https://59c7ea6bec1c6.streamlock.net/filbox/ahaber.stream/playlist.m3u8
+#EXTINF:-1,TR +NTV
+https://59c7ea6bec1c6.streamlock.net/filbox/ntv.stream/playlist.m3u8
+#EXTINF:-1,TR +CNN TÜRK
+https://59c7ea6bec1c6.streamlock.net/filbox/cnnturk.stream/playlist.m3u8
+#EXTINF:-1,TR +24 TV
+https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1,TR +TGRT HABER
+https://59c7ea6bec1c6.streamlock.net/filbox/tgrthaber.stream/playlist.m3u8
+#EXTINF:-1,TR +HABERTÜRK
+https://59c7ea6bec1c6.streamlock.net/filbox/haberturk.stream/playlist.m3u8
+#EXTINF:-1,TR +BLOOMBERG HT
+https://tv.ensonhaber.com/tv/tr/bloomberght/index.m3u8
+#EXTINF:-1,TR +TVNET
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
+#EXTINF:-1,TR +AKİT TV
+http://akittv-live.ercdn.net/akittv/akittv.m3u8
+#EXTINF:-1,TR +BRT 1
+http://kuzeykibris.tv/m3u8/tv_brt1.m3u8
+#EXTINF:-1,TR +TV EM
+https://cdn-tvem.yayin.com.tr/TVEM/TVEM/playlist.m3u8
+#EXTINF:-1,TR +TRT TÜRK
+https://tv-trtturk.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +TRT AVAZ
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TR +HABER GLOBAL
+https://59c7ea6bec1c6.streamlock.net/filbox/haberglobal.stream/playlist.m3u8
+#EXTINF:-1,TR +HALK TV
+https://59c7ea6bec1c6.streamlock.net/filbox/halktv.stream/playlist.m3u8
+#EXTINF:-1,TR +TRT WORLD
+https://tv-trtworld.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +BLOOMBERG TV
+http://www.bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1,TR +ALJAZEERA ARABIC
+http://live-hls-web-aja.getaj.net/AJA/05.m3u8
+#EXTINF:-1,TR +ALJAZEERA ENGLISH
+http://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1,TR +AL ARABY
+https://alaraby.cdn.octivid.com/alaraby/smil:alaraby.stream.smil/playlist.m3u8
+#EXTINF:-1,TR +TRT ARABİ
+https://tv-trtarabi.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +DW-TV (ENGLISH)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8
+#EXTINF:-1,TR +DW-TV (GERMAN)
+https://dwamdstream106.akamaized.net/hls/live/2017965/dwstream106/stream03/streamPlaylist.m3u8
+#EXTINF:-1,TR +FRANCE 24 ENGLISH
+http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+#EXTINF:-1,TR +FRANCE 24 FRANÇAİS
+http://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+#EXTINF:-1,TR +CGTN
+http://live.cgtn.com/1000/prog_index.m3u8
+#EXTINF:-1,TR +RUSSIA 24
+http://radio-live-mg.rtr-vesti.ru/hls/russia_24/playlist_2.m3u8
+#EXTINF:-1,TR +YABAN TV
+https://59cba4d34b678.streamlock.net/live1/yabantv/playlist.m3u8
+#EXTINF:-1,TR +HABİTAT TV
+https://59c7ea6bec1c6.streamlock.net/filbox/habibattv.stream/playlist.m3u8
+#EXTINF:-1,TR +TRT BELGESEL
+https://tv-trtbelgesel.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +DOCUMAX
+https://cdn.videobulut.com/35/3811/hf5TdZAR9AKT/hf5TdZAR9AKT.mpd
+#EXTINF:-1,TR +RTG INT
+http://strm.yandex.ru/kal/rtg/rtg0_169_480p.json/index-v1-a1.m3u8
+#EXTINF:-1,TR +CGTN DOCUMENTARY
+http://livedoc.cgtn.com/1000d/prog_index.m3u8
+#EXTINF:-1,TR +AZ TV
+https://59c7ea6bec1c6.streamlock.net/filbox/aztv.stream/playlist.m3u8
+#EXTINF:-1,TR +TV5MONDE
+http://v3plusinfo247hls-i.akamaihd.net/hls/live/218877-b/v3plusinfo247hls/v3plusinfo247hls_1_1.m3u8
+#EXTINF:-1,TR +SAUDI 1
+http://cdnamd-hls-globecast.akamaized.net/live/ramdisk/saudi_tv/hls1/saudi_tv.m3u8
+#EXTINF:-1,TR +QAZAQ TV
+http://kazakhtv.ultraiptv.com/kazakhtv/playlist.m3u8
+#EXTINF:-1,TR +RTR PLANETA
+http://cdnmg.secure.live.rtr-vesti.ru/live/smil:rtrp.smil/playlist.m3u8
+#EXTINF:-1,TR +KBS WORLD
+http://livecdn.fptplay.net/sdb/kbs_hls.smil/chunklist_b2500000.m3u8
+#EXTINF:-1,TR +NHK WORLD-JPN
+http://nhkwlive-xjp.akamaized.net/hls/live/2003458/nhkwlive-xjp-en/index_1M.m3u8
+#EXTINF:-1,TR +ARIRANG
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1,TR +UA TV
+http://ua-tv-hls2.cosmonova.net.ua/hls/ua-tv_ua_mid/index.m3u8
+#EXTINF:-1,TR +TRSPOR
+http://37.221.122.86:8383/trspor.ts
+#EXTINF:-1,TR +TRT SPOR
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TR +beIN SPORTS HABER
+https://59c7ea6bec1c6.streamlock.net/filbox/beinsporthaber.stream/playlist.m3u8
+#EXTINF:-1,TR +A SPOR
+https://59c7ea6bec1c6.streamlock.net/filbox/aspor.stream/playlist.m3u8
+#EXTINF:-1,TR +TRACE SPORT STARS
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1,TR +TRT SPOR YILDIZ
+https://tv-trtspor2.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +SPORTS TV
+https://live.sportstv.com.tr/hls/low/sportstv_fhd/index.m3u8
+#EXTINF:-1,TR +FB TV
+https://59c7ea6bec1c6.streamlock.net/filbox/fbtv.stream/playlist.m3u8
+#EXTINF:-1,TR +GS TV
+https://owifavo5.rocketcdn.com/gstv/gstv.smil/chunklist_b2128000_sltur.m3u8
+#EXTINF:-1,TR +TJK TV
+http://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1,TR +TRT ÇOCUK
+https://tv-trtcocuk.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +DUCK TV
+http://mmm-ducktv-2-it.samsung.wurl.com/manifest/playlist.m3u8
+#EXTINF:-1,TR +TRT EBA TV İLKOKUL
+https://tv-e-okul00.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +TRT EBA TV ORTAOKUL
+https://tv-e-okul01.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +TRT EBA TV LİSE
+https://tv-e-okul02.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1,TR +DİYANET TV
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+#EXTINF:-1,TR +SEMERKAND TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playist.m3u8
+#EXTINF:-1,TR +DOST TV
+https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:-1,TR +AL QURAN AL KAREEM
+http://m.live.net.sa:1935/live/quran/playlist.m3u8
+#EXTINF:-1,TR +AL SUNNAH AL NABAWIYAH
+http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+#EXTINF:-1,TR +TRT MÜZİK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TR +DREAM TURK
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TR +FİLODİ
+https://cdn.videobulut.com/35/3811/2Rb8y66sA2sV/2Rb8y66sA2sV.mpd
+#EXTINF:-1,TR +ARABESK TV
+http://yayin.santraltr.com/hls/arabeskyeni.m3u8
+#EXTINF:-1,TR +POWER TV
+http://livetv.powerapp.com.tr/powerTV/powerhd.smil/playist.m3u8
+#EXTINF:-1,TR +POWERTÜRK TV
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playist.m3u8
+#EXTINF:-1,TR +MİLYON TV
+https://sosyoapp-live.cdnnew.com/sosyo/buraya-bir-isim-verin.m3u8
+#EXTINF:-1,TR +MÜZİK HABERCİSİ
+https://tv170.ozelip.com:1936/muzik/muzik/playlist.m3u8
+#EXTINF:-1,TR +TATLISES TV
+http://waw2.artiyerelmedya.net/tatlisestv/bant1/playlist.m3u8
+#EXTINF:-1,TR +EKİNTÜRK TV
+https://59cba4d34b678.streamlock.net/filbox/ekintv.stream/playlist.m3u8
+#EXTINF:-1,TR +TRACE URBAN
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1,TR +FASHION TV
+http://fash1043.cloudycdn.services/slive/_definst_/ftv_ftv_pg13_zw9_27065_ftv_pg13_196_hls.smil/playlist.m3u8
+#EXTINF:-1,TR +INSIGHT TV
+https://dai.google.com/linear/hls/event/KAfBFcVrQgKmHhpzvkEn9A/master.m3u8
