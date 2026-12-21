@@ -35,7 +35,20 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197425&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
 #EXTINF:-1, beIN Movies Stars
 https://xbyte.lxi.be/vavo.php?ID=1963748784
-#EXTINF:-1,
+#EXTINF:-1, Dizimax
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197140&extension=ts&play_token=IsxEkfERFU
+#EXTINF:-1, MovieSmart Türk
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197136&extension=ts&play_token=XUCMlJbssm
+#EXTINF:-1, Sinema 1001
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197121&extension=ts&play_token=jNoNfQTSEm
+#EXTINF:-1, Sinema Komedi
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197126&extension=ts&play_token=VsyScjJNVY
+#EXTINF:-1, Sinema Yerli
+https://xbyte.lxi.be/vavo.php?ID=1897159473
+#EXTINF:-1, Sinema TV
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197130&extension=ts&play_token=OGpmnWnGk8
+#EXTINF:-1, 
+#EXTINF:-1, 
 #EXTINF:-1, TRT1
 http://92.5.166.217/trt1
 #EXTINF:-1, Star
