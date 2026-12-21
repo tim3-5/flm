@@ -21,6 +21,21 @@ http://92.5.166.217/atv
 http://92.5.166.217:8087/bs1kutu
 #EXTINF:-1, Beinspr
 http://92.5.166.217:8087/bs1hd
+#EXTINF:-1, Beinspr2
+https://lgmtk4.top/beinsports2fhd/mono.m3u8
+#EXTINF:-1, Beinspr3
+https://lgmtk4.top/beinsports1fhd/mono.m3u8
+#EXTINF:-1, TLC
+http://176.65.153.66:6001/play/a01v/index.m3u8
+#EXTINF:-1, beIN Gurme
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197426&extension=ts&play_token=z6b3kUSeDy
+#EXTINF:-1, beIN İZ
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197425&extension=ts&play_token=ZLI7ilYODf
+#EXTINF:-1, beIN Movies Türk
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
+#EXTINF:-1, beIN Movies Stars
+https://xbyte.lxi.be/vavo.php?ID=1963748784
+#EXTINF:-1,
 #EXTINF:-1, TRT1
 http://92.5.166.217/trt1
 #EXTINF:-1, Star
