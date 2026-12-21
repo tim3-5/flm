@@ -13,12 +13,8 @@ https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8
 https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
 #EXTINF:-1, Bloomberg HT
 https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
-#EXTINF:-1, Akit TV
-https://akittv-live.ercdn.net/akittv/akittv_480p.m3u8?hash=3f277808dd527874fba12c4fb05536f5
 #EXTINF:-1,Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8
-#EXTINF:-1,TV Net
-https://mn-nl.mncdn.com/tvnet/tvnet/chunklist.m3u8
 #EXTINF:-1, ATV
 http://92.5.166.217/atv
 #EXTINF:-1, Spor tv
@@ -65,40 +61,16 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8?tv=1
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1, TRT DIYANET COCUK
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1, Rafadan tayfa
-http://87.121.104.29:1071/trtcocukyt/stream.m3u8?token=f232bfb36ba35557b5caaf257f212518
 #EXTINF:-1, Spacetoon
 http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, MCTV
 https://n2.burst.cdn.jetstre.am/session/450f4c594b612903b7d42d421fb93c21/sz/mceutv/wowza4/live/mc2/chunklist.m3u8
-#EXTINF:-1, 7 numara
-http://79.76.38.21/yt/YedinumaradizisiTRT.m3u8
-#EXTINF:-1, 25film
-http://79.76.38.21/yt/25FilmTR.m3u8
-#EXTINF:-1, Arzu film
-http://79.76.38.21/yt/arzufilm1964.m3u8
-#EXTINF:-1, Gulsah film
-http://79.76.38.21/yt/GulsahFilmOfficial.m3u8
-#EXTINF:-1, KurtlarVadisi
-http://79.76.38.21/yt/KurtlarVadisi.m3u8
-#EXTINF:-1, NatGeo
-http://79.76.38.21/yt/NatGeo.m3u8
-#EXTINF:-1, NatGeoAnimals
-http://79.76.38.21/yt/NatGeoAnimals.m3u8
-#EXTINF:-1, Animalplanet
-http://79.76.38.21/yt/animalplanet.m3u8
-#EXTINF:-1, Discovery
-http://79.76.38.21/yt/discovery.m3u8
 #EXTINF:-1, Dmax
 http://exchange.cdnrdn.com:9090/TR-N/DMAX_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, Cartoontv
 http://exchange.cdnrdn.com:9090/TR/cartoonnetwork-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, CIZGI-FIM.TV
 http://stream.tvcdn.net/cocuk-egitim/cizgi-film-tv.m3u8
-#EXTINF:-1, Balkan turk
-http://live.euromediacenter.com/balkanturktv/tracks-v1a1/mono.m3u8
-#EXTINF:-1, Yansimasinematv
-http://cdn4.yayin.com.tr/yansimasinematv/video.m3u8
 #EXTINF:-1, Sdm sinema
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1, Tlc tr
