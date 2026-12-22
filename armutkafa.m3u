@@ -35,6 +35,8 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197425&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197155&extension=ts&play_token=bGp1orGGzP
 #EXTINF:-1, beIN Movies Stars
 https://xbyte.lxi.be/vavo.php?ID=1963748784
+#EXTINF:-1, Sinema Aile2
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3000594763000000000000
 #EXTINF:-1, Dizimax
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197140&extension=ts&play_token=IsxEkfERFU
 #EXTINF:-1, MovieSmart Türk
@@ -47,6 +49,26 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197126&exte
 https://xbyte.lxi.be/vavo.php?ID=1897159473
 #EXTINF:-1, Sinema TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197130&extension=ts&play_token=OGpmnWnGk8
+#EXTINF:-1, DISCOVERY CHANNEL HD 
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F4017734592.m3u8
+#EXTINF:-1, Love Nature
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F3578706863.m3u8
+#EXTINF:-1, NAT GEO WILD
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1999823186.m3u8
+#EXTINF:-1, ANIGO ZOREX KIDS
+http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1528949791.m3u8
+#EXTINF:-1, TRAVEL TV
+https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1, TRT BELGESEL
+https://tv.ysrbey.com/live/Mehmet/7lvvALjA/838.m3u8
+#EXTINF:-1, SmartCocuk
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4277750275000000000000
+#EXTINF:-1, Disney JR
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F649228722000000000000
+#EXTINF:-1, FIX Sinema
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F239201347000000000000
+#EXTINF:-1, Kemal Sunal2
+https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4275446197000000000000
 #EXTINF:-1, TRT1
 http://92.5.166.217/trt1
 #EXTINF:-1, Star
