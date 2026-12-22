@@ -69,6 +69,8 @@ https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2F
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F239201347000000000000
 #EXTINF:-1, Kemal Sunal2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4275446197000000000000
+#EXTINF:-1, Kurtlar Vadisi
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/kurtlar-vadisi-pusu.m3u8
 #EXTINF:-1, TRT1
 http://92.5.166.217/trt1
 #EXTINF:-1, Star
@@ -109,6 +111,8 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8?tv=1
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1, TRT DIYANET COCUK
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1, KİKA
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1, Spacetoon
 http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, MCTV
@@ -261,3 +265,15 @@ https://cdn-v.pr.trt.com.tr/trtcocuk/website/7683a1ec-0512-4332-9ff6-c9e64fcf7da
 https://cdn-v.pr.trt.com.tr/trtcocuk/website/ea8f3ea7-9742-4cbd-a270-f4aebcd1ab6e/master.m3u8
 #EXTINF:1 tvg-logo="https://cdn-i.pr.trt.com.tr/trtcocuk/8516422.jpeg",TRT Çocuk Şarkıları 23
 https://cdn-v.pr.trt.com.tr/trtcocuk/website/ed7dd417-b87c-484c-a325-4382cc24e45c/master.m3u8
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/dizi/avrupa-yakasi/190_f8t6/de58c78a-09a8-4039-8edc-2f441a59cb01_1800.mp4
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/dizi/avrupa-yakasi/188_rkxb/af5ad9ad-c2c0-4abe-8057-fe124ca5dd0d_1800.mp4
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/dizi/avrupa-yakasi/187_taiw/9ac13d25-3afd-416d-b34b-82997d5b6d64_1800.mp4
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/2023/08/de346cbd-8ac6-43f8-b3d8-a73fa2b8f7d8_0400.mp4
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/dizi/avrupa-yakasi/186_jwcx/0767da06-fd10-4c21-aaf8-a366625f1cff_1800.mp4
+#EXTINF:-1 tvg-id="avrupayakasi" tvg-name="Avrupa Yakası" group-title="Türk Dizileri",Avrupa Yakası - ATV
+https://atv-vod.ercdn.net/video/2022/08/d6c1228d-d4f6-498c-b2da-b9f9844f3671_0400.mp4
