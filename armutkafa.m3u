@@ -2,25 +2,148 @@
 #EXTINF:-1, TRT HABER 
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1, CNN TURK
-http://92.5.166.217/cnnturk
+http://92.5.166.217:8087/v.php?p=live&id=2056768647bd7eb3f3cf70
 #EXTINF:-1, NTV
 https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8
 #EXTINF:-1, GLOBAL
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1, Tele1
-https://tele1-live.ercdn.net/tele1/tele1_1080p.m3u8
+#EXTINF:-1, SHOW TV
+http://92.5.166.217:8087/v.php?p=live&id=8795889605c7795ac9528
+#EXTINF:-1, SINEMA 1002
+http://92.5.166.217:8087/v.php?p=live&id=1076643856c5c88735393f
+#EXTINF:-1, SINEMA AKSIYON 2
+http://92.5.166.217:8087/v.php?p=live&id=344071158009740df4a222
+#EXTINF:-1, SINEMA AILE 2
+http://92.5.166.217:8087/v.php?p=live&id=30005947634e6b4664fb0b
+#EXTINF:-1, SINEMA KOMEDI
+http://92.5.166.217:8087/v.php?p=live&id=4407749499b6c2037cd18
+#EXTINF:-1, SINEMA 1001
+http://92.5.166.217:8087/v.php?p=live&id=27613851667b0cf470c1d7
+#EXTINF:-1, SINEMA AKSIYON
+http://92.5.166.217:8087/v.php?p=live&id=2246993811df5da1c0152b
+#EXTINF:-1, SINEMA TV
+http://92.5.166.217:8087/v.php?p=live&id=2780830033f62b9d4a4669
+#EXTINF:-1, SINEMA YERLI
+http://92.5.166.217:8087/v.php?p=live&id=397160342723f52ab76e2e
+#EXTINF:-1, SPOR SMART
+http://92.5.166.217:8087/v.php?p=live&id=3159604752e1cba547bb
+#EXTINF:-1, STAR TV
+http://92.5.166.217:8087/v.php?p=live&id=219297129315c074c03f8e
+#EXTINF:-1, TEVE2
+http://92.5.166.217:8087/v.php?p=live&id=1917502631a9b6866e12b6
+#EXTINF:-1, TGRT HABER
+http://92.5.166.217:8087/v.php?p=live&id=190715470454a282dd6577
+#EXTINF:-1, TRT1
+http://92.5.166.217:8087/v.php?p=live&id=1762199258e25181300f62
+#EXTINF:-1, TRT2
+http://92.5.166.217:8087/v.php?p=live&id=38843190334c7e81c1c6fc
+#EXTINF:-1, TRT3
+http://92.5.166.217:8087/v.php?p=live&id=418740351278f04c94b243
+#EXTINF:-1, TRT BELGESEL
+http://92.5.166.217:8087/v.php?p=live&id=786973656b665fa8beb18
+#EXTINF:-1, TRT HABER
+http://92.5.166.217:8087/v.php?p=live&id=6036516388b222edb706e
+#EXTINF:-1, TRT TURK
+http://92.5.166.217:8087/v.php?p=live&id=35084774810a78b091aa35
+#EXTINF:-1, TV8
+http://92.5.166.217:8087/v.php?p=live&id=2693299013444c726b1ee4
+#EXTINF:-1, TV85
+http://92.5.166.217:8087/v.php?p=live&id=18867436247890d4c5bd71
+#EXTINF:-1, TV100
+http://92.5.166.217:8087/v.php?p=live&id=626790146ece46055051c
+#EXTINF:-1, TVNET
+http://92.5.166.217:8087/v.php?p=live&id=1738739277a6ed7f08cfb3
+#EXTINF:-1, VIA HISTORY
+http://92.5.166.217:8087/v.php?p=live&id=1335130209de4b92f31496
+#EXTINF:-1, 24 KITCHEN
+http://92.5.166.217:8087/v.php?p=live&id=332950484357e3f01f03c1
+#EXTINF:-1, 360
+http://92.5.166.217:8087/v.php?p=live&id=865410951ffe12c74b00b
+#EXTINF:-1, A2
+http://92.5.166.217:8087/v.php?p=live&id=759245925a154b345865d
+#EXTINF:-1, AHABER
+http://92.5.166.217:8087/v.php?p=live&id=159609588253825d67ec56
+#EXTINF:-1, ANIMATION
+http://92.5.166.217:8087/v.php?p=live&id=7274274379cbbe0c37b06
+#EXTINF:-1, ARENA BOX FILM
+http://92.5.166.217:8087/v.php?p=live&id=28537307030aac03ac9f83
+#EXTINF:-1, ATV
+http://92.5.166.217:8087/v.php?p=live&id=4559304258567c5d6cd2a
+#EXTINF:-1, ATV AVRUPA
+http://92.5.166.217:8087/v.php?p=live&id=31959103511474b82d3792
+#EXTINF:-1, ATV FHD
+http://92.5.166.217:8087/v.php?p=live&id=28610106416f22e0cc8dbc
+#EXTINF:-1, BABY TV
+http://92.5.166.217:8087/v.php?p=live&id=41848652906e4c7a933f55
+#EXTINF:-1, BARBIE TV
+http://92.5.166.217:8087/v.php?p=live&id=280573123054a8c61dd62
+#EXTINF:-1, BBC EARTH
+http://92.5.166.217:8087/v.php?p=live&id=2618455562938e9a0e0faf
+#EXTINF:-1, BBC EARTH PREMIE
+http://92.5.166.217:8087/v.php?p=live&id=3542661904b4290d308828
+#EXTINF:-1, BINE1
+http://92.5.166.217:8087/v.php?p=live&id=1363827223a1c98515d612
+#EXTINF:-1, FLM1
+http://92.5.166.217:8087/v.php?p=live&id=29307461023dd1f85985b0
+#EXTINF:-1, FLM2
+http://92.5.166.217:8087/v.php?p=live&id=391012970274e1f1b46029
+#EXTINF:-1, FLM3
+http://92.5.166.217:8087/v.php?p=live&id=35641061340ab1a36ee3bd
+#EXTINF:-1, FLM4
+http://92.5.166.217:8087/v.php?p=live&id=2120218356a82436bd0e59
+#EXTINF:-1, FLM5
+http://92.5.166.217:8087/v.php?p=live&id=250091316466da3ef72786
+#EXTINF:-1, FLM6
+http://92.5.166.217:8087/v.php?p=live&id=1835579025e6a7c2daa604
+#EXTINF:-1, SERI1
+http://92.5.166.217:8087/v.php?p=live&id=2190922298d7f7ef0a716a
+#EXTINF:-1, FLM KOMEDI
+http://92.5.166.217:8087/v.php?p=live&id=1668144911142c3ab6cc28
+#EXTINF:-1, BINE2
+http://92.5.166.217:8087/v.php?p=live&id=1447241506bdccfad8b85c
+#EXTINF:-1, BINE3
+http://92.5.166.217:8087/v.php?p=live&id=3410167560f6960a0d6de9
+#EXTINF:-1, BINE4
+http://92.5.166.217:8087/v.php?p=live&id=3640906370384c4c528e99
+#EXTINF:-1, BINE5
+http://92.5.166.217:8087/v.php?p=live&id=12304481920a92c9204dcd
+#EXTINF:-1, BINE 8K
+http://92.5.166.217:8087/v.php?p=live&id=2113462398d8dd57a8ea73
+#EXTINF:-1, CAILLOU TV
+http://92.5.166.217:8087/v.php?p=live&id=36262892309c36be6d6419
+#EXTINF:-1, CMAX1
+http://92.5.166.217:8087/v.php?p=live&id=232324779155d8ab4496b8
+#EXTINF:-1, CMAX2
+http://92.5.166.217:8087/v.php?p=live&id=817501162d06d99f43901
+#EXTINF:-1, CMAXYERLI
+http://92.5.166.217:8087/v.php?p=live&id=2269432865f8b92d559c90
+#EXTINF:-1, CMAXYERLI2
+http://92.5.166.217:8087/v.php?p=live&id=18780667860103d58f1193
+#EXTINF:-1, DAVINCI
+http://92.5.166.217:8087/v.php?p=live&id=220576533165e4633695d4
+#EXTINF:-1, DHA 
+http://92.5.166.217:8087/v.php?p=live&id=40223592760f0af9f37d41
+#EXTINF:-1, DSC IDX
+http://92.5.166.217:8087/v.php?p=live&id=9700986623c97a7651f69
+#EXTINF:-1, DSC SCI
+http://92.5.166.217:8087/v.php?p=live&id=369885232360b4a1528ab4
+#EXTINF:-1, DISNEY
+#EXTINF:-1, 
+#EXTINF:-1, 
+#EXTINF:-1, 
+#EXTINF:-1, 
+#EXTINF:-1, BEYAZ TV
+http://92.5.166.217:8087/v.php?p=live&id=805689873341639546753
 #EXTINF:-1, Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
-#EXTINF:-1, Bloomberg HT
-https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
+#EXTINF:-1, Baby TV
+http://92.5.166.217:8087/v.php?p=live&id=175831345619066ec797e8
 #EXTINF:-1,Ekol TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8
 #EXTINF:-1, ATV
-http://92.5.166.217/atv
+http://92.5.166.217:8087/v.php?p=live&id=2325261286cc81b01cf95d
 #EXTINF:-1, Spor tv
 http://92.5.166.217:8087/bs1kutu
-#EXTINF:-1, Beinspr
-http://92.5.166.217:8087/bs1hd
 #EXTINF:-1, Beinspr2
 https://lgmtk4.top/beinsports2fhd/mono.m3u8
 #EXTINF:-1, Beinspr3
@@ -43,8 +166,6 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197140&exte
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197136&extension=ts&play_token=XUCMlJbssm
 #EXTINF:-1, Sinema 1001
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197121&extension=ts&play_token=jNoNfQTSEm
-#EXTINF:-1, Sinema Komedi
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197126&extension=ts&play_token=VsyScjJNVY
 #EXTINF:-1, Sinema Yerli
 https://xbyte.lxi.be/vavo.php?ID=1897159473
 #EXTINF:-1, Sinema TV
@@ -59,32 +180,20 @@ http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1528949791.m3u8
 #EXTINF:-1, TRAVEL TV
 https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1, TRT BELGESEL
-https://tv.ysrbey.com/live/Mehmet/7lvvALjA/838.m3u8
+#EXTINF:-1, FX TV
+http://92.5.166.217:8087/v.php?p=live&id=15614953198c1780c4df07
 #EXTINF:-1, SmartCocuk
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4277750275000000000000
-#EXTINF:-1, Disney JR
-https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F649228722000000000000
+#EXTINF:-1, HABER GLOBAL
+http://92.5.166.217:8087/v.php?p=live&id=11966263871c480a66a299
 #EXTINF:-1, FIX Sinema
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F239201347000000000000
 #EXTINF:-1, Kemal Sunal2
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4275446197000000000000
 #EXTINF:-1, Kurtlar Vadisi
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/kurtlar-vadisi-pusu.m3u8
-#EXTINF:-1, TRT1
-http://92.5.166.217/trt1
-#EXTINF:-1, Star
-http://92.5.166.217/startv
-#EXTINF:-1, Now
-http://92.5.166.217/nowtv
-#EXTINF:-1, Show
-http://92.5.166.217/showtv
 #EXTINF:-1, KanalD
-http://92.5.166.217/kanald
-#EXTINF:-1, TV8
-http://92.5.166.217/tv8
-#EXTINF:-1, TV85
-http://92.5.166.217:8087/tv85
+http://92.5.166.217:8087/v.php?p=live&id=16776796840463f6dcff41
 #EXTINF:-1, TEVE2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 #EXTINF:-1, A2
@@ -97,10 +206,16 @@ https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
 #EXTINF:-1, CINE 5
 https://host.onlineradyotv.net:8081/cine5tv/index.m3u8
-#EXTINF:-1, CINE 6
-https://canli.cine6tv.com.tr:3614/stream/play.m3u8
-#EXTINF:-1, BEIN1
-http://92.5.166.217/beinsports1
+#EXTINF:-1, LOVE NATURE
+http://92.5.166.217:8087/v.php?p=live&id=3578706863eeeea821418e
+#EXTINF:-1, MINIKA GO
+http://92.5.166.217:8087/v.php?p=live&id=1230912428fed514f6312b
+#EXTINF:-1, NAT GEO
+http://92.5.166.217:8087/v.php?p=live&id=10783553250ea885deefe4
+#EXTINF:-1, NICKTOONS
+http://92.5.166.217:8087/v.php?p=live&id=988691374172058ef3d50
+#EXTINF:-1, NOW TV
+http://92.5.166.217:8087/v.php?p=live&id=2578197593a87a0ba68631
 #EXTINF:-1, TRTSPOR
 http://92.5.166.217:8087/trtspor
 #EXTINF:-1, MINIKA COCUK
@@ -115,16 +230,8 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #EXTINF:-1, Spacetoon
 http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1, Dmax
-http://exchange.cdnrdn.com:9090/TR-N/DMAX_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1, Cartoontv
-http://exchange.cdnrdn.com:9090/TR/cartoonnetwork-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1, CIZGI-FIM.TV
-http://stream.tvcdn.net/cocuk-egitim/cizgi-film-tv.m3u8
 #EXTINF:-1, Sdm sinema
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1, Tlc tr
-http://exchange.cdnrdn.com:9090/TR-N/TLC_HD-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, Mega TV
 http://145.239.37.125:20458/megatv/megatv/playlist.m3u8
 #EXTINF:-1, Kpop-Hunterix-iblis avcilari
@@ -133,12 +240,8 @@ https://pixeldrain.com/api/file/aXWCmYYr?download
 https://pixeldrain.com/api/file/Gr8hqD2d?download
 #EXTINF:-1, Patron Bebek: Noel Sürprizi
 https://pixeldrain.com/api/file/U6y1GCXP?download
-#EXTINF:-1, Yüz-Yüze
-https://pixeldrain.com/api/file/iMokmx9o?download
 #EXTINF:-1,CENNET MAHALLESI
 https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-#EXTINF:-1,TABII TV
-https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1,TV SABAN
 https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
 #EXTINF:-1,POWER TÜRK TAPTAZE
@@ -159,8 +262,6 @@ http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
 https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 #EXTINF:-1, MÜZİK
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1, TATLISES
-https://live.artidijitalmedya.com/artidijital_tatlisestv/tatlisestv/playlist.m3u8
 #EXTINF:-1, NUMBER ONE TÜRK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 #EXTINF:-1, NUMBER ONE TÜRK ASK
@@ -195,18 +296,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2e
 http://dygvideo.dygdigital.com/live/hls/puhukralpopdai?m3u8
 #EXTINF:-1, KRAL - KRAL POP (backup)
 https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=f38a38b4-ce55-4040-8676-9826937d6128
-#EXTINF:-1, AVRUPA YAKASI
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=NGsjOrzwjZk
-#EXTINF:-1, TAFF FILM
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=PHndg2Opofw
-#EXTINF:-1, COKLU EKRAN HABER
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=QXbvmSYFgxg
-#EXTINF:-1, TÜRK FILM
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=ipG8LTPdR0Y
-#EXTINF:-1, ERSOY FILM
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=czyGeJT32pw
-#EXTINF:-1, AKSIYON SINEMA
-https://mirti68.alwaysdata.net/youtube/youtube.php?ID=i2hNctAT7jE
 #EXTINF:-1, RECEP IVEDIK 8
 https://storage4.storagedomain.cfd/5421/master.m3u8
 #EXTINF:-1, HOPLAYANLAR
