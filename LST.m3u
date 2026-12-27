@@ -5,8 +5,6 @@ http://92.5.166.217:8087/v.php?p=live&id=3979837190d92f4a65c83b
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1, KİKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-#EXTINF:-1, Spacetoon
-http://exchange.cdnrdn.com:9090/TR/spacetoonhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
 #EXTINF:-1, TRT EBA
 http://92.5.166.217:8087/v.php?p=live&id=228765803362ec29207df8
 #EXTINF:-1, ANIMATION
