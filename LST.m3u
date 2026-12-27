@@ -17,32 +17,14 @@ http://92.5.166.217:8087/v.php?p=live&id=36262892309c36be6d6419
 http://freedomx.alwaysdata.net/resolver/play?url=https%3A%2F%2Fvavoo.to%2Flive2%2Fplay3%2F1528949791.m3u8
 #EXTINF:-1, DISNEY
 http://92.5.166.217:8087/v.php?p=live&id=396367809728cc9e22209f
-#EXTINF:-1, DKIDS
-http://92.5.166.217:8087/v.php?p=live&id=1383473435135cf669b662
 #EXTINF:-1, ANIMATION
 http://92.5.166.217:8087/v.php?p=live&id=7274274379cbbe0c37b06
-#EXTINF:-1, NICK JR
-http://92.5.166.217:8087/v.php?p=live&id=85708551c8303cc96ebd
-#EXTINF:-1, SIRINLER
-http://92.5.166.217:8087/v.php?p=live&id=17662417455982b1730d90
-#EXTINF:-1, PEPE TV
-http://92.5.166.217:8087/v.php?p=live&id=2502633157e4cecb0b9c9c
 #EXTINF:-1, PISI TV
 http://92.5.166.217:8087/v.php?p=live&id=3728165823dca073d0a662
 #EXTINF:-1, POKEMON TV
 http://92.5.166.217:8087/v.php?p=live&id=11691035975409e65ccbdf
-#EXTINF:-1, BABY TV
-http://92.5.166.217:8087/v.php?p=live&id=41848652906e4c7a933f55
-#EXTINF:-1, Baby TV
-http://92.5.166.217:8087/v.php?p=live&id=175831345619066ec797e8
-#EXTINF:-1, BARBIE TV
-http://92.5.166.217:8087/v.php?p=live&id=280573123054a8c61dd62
 #EXTINF:-1, SmartCocuk
 https://tvvoo.stremio-italia.eu/live/manifest.m3u8?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4277750275000000000000
-#EXTINF:-1, MINIKA GO
-http://92.5.166.217:8087/v.php?p=live&id=1230912428fed514f6312b
-#EXTINF:-1, NICKTOONS
-http://92.5.166.217:8087/v.php?p=live&id=988691374172058ef3d50
 #EXTINF:-1, MINIKA COCUK
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
 #EXTINF:-1, MINIKA GO
@@ -73,8 +55,6 @@ http://92.5.166.217:8087/v.php?p=live&id=219297129315c074c03f8e
 http://92.5.166.217:8087/v.php?p=live&id=113412438222c1fe60b23d
 #EXTINF:-1, ATV
 http://92.5.166.217:8087/v.php?p=live&id=4559304258567c5d6cd2a
-#EXTINF:-1, ATV AVRUPA
-http://92.5.166.217:8087/v.php?p=live&id=31959103511474b82d3792
 #EXTINF:-1, ATV FHD
 http://92.5.166.217:8087/v.php?p=live&id=28610106416f22e0cc8dbc
 #EXTINF:-1, EUROD
@@ -95,8 +75,6 @@ http://92.5.166.217:8087/v.php?p=live&id=117018314962b4e9489718
 http://92.5.166.217:8087/v.php?p=live&id=31645146969d653b3c12ef
 #EXTINF:-1, SHOW TV
 http://92.5.166.217:8087/v.php?p=live&id=3537232978db7b25368a4b
-#EXTINF:-1, SHOWMAX
-http://92.5.166.217:8087/v.php?p=live&id=1197572527f8384c637ae4
 #EXTINF:-1, SHOWTURK
 http://92.5.166.217:8087/v.php?p=live&id=6059298215f8d058d8877
 #EXTINF:-1, STAR TV
